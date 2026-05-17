@@ -1,0 +1,129 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  white-space: nowrap;
+}
+
+.medium {
+  padding: 10px 20px;
+  min-height: 36px;
+}
+
+.large {
+  padding: 12px 24px;
+  min-height: 44px;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Contained Primary */
+.contained.primary {
+  background-color: #1976D2;
+  color: #FFFFFF;
+}
+.contained.primary:hover {
+  background-color: #1565C0;
+}
+.contained.primary:active {
+  background-color: #0D47A1;
+}
+
+/* Contained Secondary */
+.contained.secondary {
+  background-color: #EFF1F5;
+  color: #2A2E33;
+}
+.contained.secondary:hover {
+  background-color: #E1E5EB;
+}
+.contained.secondary:active {
+  background-color: #CFD4DC;
+}
+
+/* Contained Error */
+.contained.error {
+  background-color: #D32F2F;
+  color: #FFFFFF;
+}
+.contained.error:hover {
+  background-color: #C62828;
+}
+.contained.error:active {
+  background-color: #B71C1C;
+}
+
+/* Text Primary */
+.text.primary {
+  background-color: transparent;
+  color: #1976D2;
+}
+.text.primary:hover {
+  background-color: #BBDEFB;
+}
+.text.primary:active {
+  background-color: #E1E5EB;
+}
+
+/* Text Secondary */
+.text.secondary {
+  background-color: transparent;
+  color: #2A2E33;
+}
+.text.secondary:hover {
+  background-color: #EFF1F5;
+}
+.text.secondary:active {
+  background-color: #E1E5EB;
+}
+
+/* Outlined Primary */
+.outlined.primary {
+  background-color: transparent;
+  color: #1976D2;
+  border: 1.5px solid #1976D2;
+}
+.outlined.primary:hover {
+  background-color: #BBDEFB;
+}
+.outlined.primary:active {
+  background-color: #E1E5EB;
+}
+
+/* Outlined Secondary */
+.outlined.secondary {
+  background-color: transparent;
+  color: #2A2E33;
+  border: 1.5px solid #CFD4DC;
+}
+.outlined.secondary:hover {
+  background-color: #EFF1F5;
+}
+
+/* Disabled */
+.disabled,
+.disabled:hover,
+.disabled:active {
+  background-color: #EFF1F5;
+  color: #B4BBC6;
+  border-color: transparent;
+  cursor: not-allowed;
+  pointer-events: none;
+}

@@ -1,0 +1,83 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  border: 1.5px solid transparent;
+  transition: background-color 0.15s ease;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+/* Filled */
+.filled.default {
+  background-color: #EFF1F5;
+  color: #2A2E33;
+}
+.filled.primary {
+  background-color: #BBDEFB;
+  color: #1565C0;
+}
+.filled.success {
+  background-color: #E8F5E9;
+  color: #2E7D32;
+}
+.filled.error {
+  background-color: #FFEBEE;
+  color: #C62828;
+}
+
+/* Outlined */
+.outlined.default {
+  background-color: transparent;
+  color: #2A2E33;
+  border-color: #CFD4DC;
+}
+.outlined.primary {
+  background-color: transparent;
+  color: #1976D2;
+  border-color: #1976D2;
+}
+.outlined.success {
+  background-color: transparent;
+  color: #2E7D32;
+  border-color: #4CAF50;
+}
+.outlined.error {
+  background-color: transparent;
+  color: #C62828;
+  border-color: #D32F2F;
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  font-size: 14px;
+}
+
+.label {
+  line-height: 1;
+}
+
+.deleteBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  font-size: 10px;
+  color: inherit;
+  opacity: 0.6;
+  transition: opacity 0.15s;
+}
+.deleteBtn:hover {
+  opacity: 1;
+}

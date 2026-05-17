@@ -1,0 +1,80 @@
+.wrapper {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  color: #6C737D;
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background-color: #FFFFFF;
+  border: 1.5px solid #CFD4DC;
+  border-radius: 8px;
+  transition: border-color 0.15s ease;
+}
+
+.inputWrapper:focus-within {
+  border-color: #1976D2;
+}
+
+.inputWrapper.error {
+  border-color: #D32F2F;
+}
+
+.inputWrapper.disabled {
+  background-color: #EFF1F5;
+  border-color: #E1E5EB;
+  cursor: not-allowed;
+}
+
+.input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #222429;
+}
+
+.input::placeholder {
+  color: #B4BBC6;
+}
+
+.input:disabled {
+  cursor: not-allowed;
+  color: #B4BBC6;
+}
+
+.adornment {
+  display: inline-flex;
+  align-items: center;
+  color: #6C737D;
+  flex-shrink: 0;
+}
+
+.helperText {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  color: #6C737D;
+}
+
+.helperError {
+  color: #D32F2F;
+}
